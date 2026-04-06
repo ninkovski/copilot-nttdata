@@ -1,0 +1,5 @@
+##Prompt 1: Generación de la Historia de Usuario (Jira)
+"Actúa como un Business Analyst experto. Lee @INSTRUCTIONS.md para conocer el formato y @TASK_CONTEXT.md para el detalle de la tarea. Genera la Historia de Usuario de Jira completa, incluyendo los 5 criterios de aceptación en formato Dado/Cuando/Entonces y la lista de Subtareas técnica permitida que aplique a este desarrollo. Guarda el resultado en el archivo ./Generado/Historia de usuario.md."
+
+##Prompt 2: Generación del Contrato OpenAPI
+"Basado en la Historia de Usuario que acabamos de definir y las reglas en @INSTRUCTIONS.md, genera el contrato openapi.yaml. Asegúrate de que el diseño sea coherente con un flujo reactivo (RxJava) y que los modelos de datos reflejen los cálculos de negocio mencionados en el contexto de la tarea. Guarda el resultado en el archivo ./Generado/openapi.yaml."
